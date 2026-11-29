@@ -1,0 +1,7 @@
+# Pronunciation dictionary, sent to Fish Audio with every request. One rule per line:  written = spoken
+#   Nginx = Engine-X                         (a plain respelling)
+#   Kubernetes = K UW2 B ER0 N EH1 T IY0 Z   (English sounds in CMU Arpabet: capital letters, stress digits)
+# A word matches wherever it appears, so avoid very short keys. Add your own lines whenever you like, then restart run.bat.
+6ix9ine = six nine
+Nginx = Engine-X
+Kubernetes = K UW2 B ER0 N EH1 T IY0 Z

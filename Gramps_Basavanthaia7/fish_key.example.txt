@@ -1,0 +1,1 @@
+Paste your Fish Audio key as the only line of a new file named fish_key.txt (same folder as run.bat), then restart run.bat.
