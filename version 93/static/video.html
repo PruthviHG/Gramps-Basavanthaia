@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-site="video">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gramps Basavanthaia — Video tools</title>
+<meta name="description" content="Video tools: video to audio, video to frames and spectrum video. Everything runs in your browser.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="/static/img/gramps-icon.png">
+<script>
+  // Set the theme before first paint (no flash).
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('osr-theme'); } catch (e) {}
+    if (t !== 'dark' && t !== 'light') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="#/" aria-label="Gramps Basavanthaia video tools — home">
+    <img class="brand-photo" src="/static/img/gramps-logo.jpg" alt="" width="36" height="36">
+    <span class="brand-name">Gramps Basavanthaia <small class="brand-sub">Video</small></span>
+  </a>
+  <nav id="site-switch" class="site-switch" aria-label="Tool set"></nav>
+  <div class="top-actions">
+    <button id="theme-btn" type="button" class="icon-btn" aria-label="Toggle theme"></button>
+    <div class="menu-wrap">
+      <button id="tools-btn" type="button" class="btn tools-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="tools-menu">
+        <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>
+        <span>Tools</span>
+      </button>
+      <div id="tools-menu" class="menu" role="menu" aria-label="Tools" hidden></div>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<noscript><p style="padding:2rem;text-align:center">Gramps Basavanthaia needs JavaScript to run.</p></noscript>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
