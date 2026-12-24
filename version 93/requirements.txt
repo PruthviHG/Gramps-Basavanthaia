@@ -1,0 +1,5 @@
+Flask>=3.0
+numpy
+requests
+onnxruntime
+imageio-ffmpeg>=0.5.1
